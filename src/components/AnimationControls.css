@@ -1,0 +1,69 @@
+.controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.play-btn {
+  padding: 14px 48px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+  letter-spacing: 0.04em;
+}
+
+.play-btn.playing {
+  background: linear-gradient(135deg, #FF8C42, #FF5F1F);
+  color: white;
+  animation: buttonPulse 1.5s ease-in-out infinite;
+}
+
+.play-btn.paused {
+  background: linear-gradient(135deg, #4CAF50, #2E7D32);
+  color: white;
+  box-shadow: 0 4px 20px rgba(76,175,80,0.5);
+}
+
+.play-btn:hover {
+  transform: scale(1.06);
+}
+
+.play-btn:active {
+  transform: scale(0.97);
+}
+
+.speed-group {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.speed-btn {
+  padding: 8px 18px;
+  font-size: 0.9rem;
+  border: 2px solid rgba(255,255,255,0.25);
+  border-radius: 30px;
+  background: rgba(255,255,255,0.08);
+  color: rgba(255,255,255,0.7);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.speed-btn:hover {
+  background: rgba(255,255,255,0.18);
+  color: white;
+  border-color: rgba(255,255,255,0.5);
+}
+
+.speed-btn.active {
+  background: rgba(255,140,66,0.3);
+  color: #FF8C42;
+  border-color: #FF8C42;
+  font-weight: 700;
+}
